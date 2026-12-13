@@ -1,0 +1,7 @@
+# Entorno de Airflow en la EC2 (~/airflow-venv).
+# Instalar Airflow con el archivo de constraints oficial de su versión y de la versión de Python:
+#   https://airflow.apache.org/docs/apache-airflow/stable/installation/installing-from-pypi.html
+apache-airflow[postgres]==3.2.1
+pandas
+boto3
+psycopg2-binary

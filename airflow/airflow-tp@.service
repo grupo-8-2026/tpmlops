@@ -1,0 +1,15 @@
+[Unit]
+Description=Airflow TP - %i
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/airflow
+ExecStart=/bin/bash -c 'source /home/ubuntu/.airflow-entorno && exec /home/ubuntu/airflow-venv/bin/airflow %i'
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

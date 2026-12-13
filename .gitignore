@@ -1,0 +1,40 @@
+# Secretos: nunca subir claves ni credenciales
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+.airflow-entorno*
+.aws/
+simple_auth_manager_passwords*
+credenciales/
+credenciales*.txt
+privado/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.log
+airflow.db*
+.tools/
+
+# Datos generados: se reproducen con GenerateTPData.ipynb (semilla fija)
+/advertiser_ids
+/product_views
+/ads_views
+resultados/
+
+# Material de la cátedra
+*.pdf
+*.docx
+Clase_MLOPS/
+
+# Notas internas de trabajo (incluyen IPs e identificadores de AWS)
+CONTEXTO_PARA_IA.md
+INFORME_TP.md

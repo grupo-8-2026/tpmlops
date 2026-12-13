@@ -1,0 +1,8 @@
+[Unit]
+Description=Renovacion del certificado HTTPS de Airflow del grupo 8
+Wants=network-online.target
+After=network-online.target nginx.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/airflow-certbot/bin/certbot renew --quiet --cert-name airflow-tp --deploy-hook "/usr/sbin/nginx -t && /usr/bin/systemctl reload nginx"

@@ -1,0 +1,2 @@
+# Entorno independiente /opt/airflow-certbot; no instalar en el venv de Airflow.
+certbot==5.11.0

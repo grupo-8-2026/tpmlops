@@ -1,0 +1,10 @@
+[Unit]
+Description=Comprobar cuatro veces por dia el certificado HTTPS de Airflow
+
+[Timer]
+OnCalendar=*-*-* 00,06,12,18:00:00
+RandomizedDelaySec=300
+Persistent=true
+
+[Install]
+WantedBy=timers.target
